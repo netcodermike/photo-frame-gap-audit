@@ -1,0 +1,13 @@
+{
+  "command": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "app.ps1"
+  ],
+  "expected": {
+    "duplicateCount": 1,
+    "missingCount": 1,
+    "sequenceCount": 2
+  }
+}
